@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft 2D",
+  "description": "Minecraft в 2D стиле Terraria с миром шириной 10 000 блоков (-5000 до +5000 от спавна), биомами, шахтами, крафтом, печами, мобами и сменой дня и ночи.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
